@@ -1,0 +1,22 @@
+{
+  "questions": [
+    "what is attendance policy",
+    "how much attendance required",
+    "where is library",
+    "library timing",
+    "when are exams",
+    "exam schedule",
+    "where is canteen",
+    "canteen timing"
+  ],
+  "answers": [
+    "Minimum 75% attendance is required.",
+    "You need at least 75% attendance.",
+    "The library is near the main academic block.",
+    "Library is open from 9 AM to 8 PM.",
+    "Exams are conducted at the end of semester.",
+    "Exam schedule will be announced by college.",
+    "Canteen is near hostel area.",
+    "Canteen is open from 8 AM to 10 PM."
+  ]
+}

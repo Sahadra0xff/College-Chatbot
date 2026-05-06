@@ -1,0 +1,1 @@
+{"results": {"Linear Regression": {"R2": 0.9, "MAE": 4.29, "RMSE": 5.47}, "Random Forest": {"R2": 0.854, "MAE": 5.45, "RMSE": 6.64}, "Gradient Boosting": {"R2": 0.861, "MAE": 5.16, "RMSE": 6.43}, "SVR": {"R2": 0.853, "MAE": 5.17, "RMSE": 6.7}}, "best": "Linear Regression"}
